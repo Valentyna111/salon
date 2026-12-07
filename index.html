@@ -13,11 +13,11 @@
    PICTURE: světlá scéna – oblouk zrcadla, kapátko, miska s krémem a ručník v ranním světle
    COLOUR and TYPE: bílá + jemná pudrová růžová, akcent hluboká růže; Marcellus + Manrope
    LAYOUT: plná šířka pásů, max 1240px obsah, ceník jako karta, rezervace v jednom sloupci */
-:root{color-scheme:dark;
---bg:light-dark(#ffffff,#0f0e0e);--soft:light-dark(#fbefe9,#261d20);--blush:light-dark(#f3d9cf,#3a2a2e);
---ink:light-dark(#141414,#f7f2ef);--mute:light-dark(#4a4a4a,#c9c1bd);--acc:light-dark(#a8405f,#ec93ac);
---line:light-dark(#ecdcd6,#2e2a2a);--card:light-dark(#ffffff,#221a1d)}
-:root[data-theme]{color-scheme:dark}
+:root{color-scheme:light;
+--bg:light-dark(#e9dac7,#0f0e0e);--soft:light-dark(#efe3d3,#261d20);--blush:light-dark(#dcc6ac,#3a2a2e);
+--ink:light-dark(#3b2416,#f7f2ef);--mute:light-dark(#5c4130,#c9c1bd);--acc:light-dark(#a8405f,#ec93ac);
+--line:light-dark(#d3bca2,#2e2a2a);--card:light-dark(#f3e9dc,#221a1d)}
+:root[data-theme]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17.5px/1.6 Marcellus,Georgia,serif;overflow-x:clip}
 h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0 0 .5em}
@@ -128,7 +128,7 @@ html{scroll-padding-top:76px;scroll-behavior:smooth}
 <style>
 #procedury,#cenik,#navsteva,#faq,#kontakt{border-top:1px solid var(--line)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:20px;margin-top:32px}
-.card{background:var(--bg);border:1px solid var(--line);border-radius:20px;box-shadow:none;padding:26px;display:flex;flex-direction:column;gap:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:none;padding:26px;display:flex;flex-direction:column;gap:10px}
 .card .meta{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;color:var(--mute)}
 .card .meta span{white-space:nowrap}
 .card p{margin:0;color:var(--mute)}
